@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore More Design</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    .explore-section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .explore-title {
+      text-align: center;
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .explore-subtitle {
+      text-align: center;
+      color: #666;
+      margin-bottom: 40px;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card-content h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+
+    .card-content p {
+      margin: 0;
+      color: #666;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 8px 14px;
+      background: #ff6b00;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 14px;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #e85f00;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="explore-section">
+    <div class="explore-title">Explore More Designs</div>
+    <div class="explore-subtitle">Discover modern construction ideas and architectural styles</div>
+
+    <div class="card-grid">
+
+      <!-- 1. Modern House Design Card -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Modern House" />
+        <div class="card-content">
+          <h3>Modern House Design</h3>
+          <p>Beautiful and minimal modern home architecture with open space planning.</p>
+          <a href="modern-house.html" class="btn">Explore</a>
+        </div>
+      </div>
+
+      <!-- 2. Luxury Villa Card -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1599423300746-b62533397364" alt="Luxury Villa" />
+        <div class="card-content">
+          <h3>Luxury Villa</h3>
+          <p>High-end villa designs with premium materials and elegant structure.</p>
+          <a href="luxury-villa.html" class="btn">Explore</a>
+        </div>
+      </div>
+
+      <!-- 3. Commercial Building Card -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6" alt="Office Building" />
+        <div class="card-content">
+          <h3>Commercial Building</h3>
+          <p>Smart and efficient office building designs for modern businesses.</p>
+          <a href="commercial-building.html" class="btn">Explore</a>
+        </div>
+      </div>
+
+      <!-- 4. Interior Design Card -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c" alt="Interior Design" />
+        <div class="card-content">
+          <h3>Interior Design</h3>
+          <p>Stylish interiors that combine comfort, beauty, and functionality.</p>
+          <!-- 🔗 INTERIOR DESIGN LINK ADDED HERE -->
+          <a href="interior design.html" class="btn">Explore</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>

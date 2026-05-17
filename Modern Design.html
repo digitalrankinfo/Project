@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Modern Design - BuildMax</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+
+    body{
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+    }
+
+    /* Navbar */
+    .navbar{
+      background: #000;
+    }
+
+    .navbar-brand{
+      color: #ffc107 !important;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .nav-link{
+      color: white !important;
+      margin-left: 15px;
+    }
+
+    .nav-link:hover{
+      color: #ffc107 !important;
+    }
+
+    /* Hero */
+    .hero{
+      height: 65vh;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?q=80&w=1974&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h1{
+      font-size: 60px;
+      font-weight: bold;
+    }
+
+    /* Cards */
+    .design-card{
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      height: 100%;
+    }
+
+    .design-card:hover{
+      transform: translateY(-8px);
+    }
+
+    .design-card img{
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .design-content{
+      padding: 25px;
+    }
+
+    /* Info Box */
+    .info-box{
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    /* Button */
+    .btn-design{
+      background: #ffc107;
+      border: none;
+      padding: 14px 35px;
+      font-weight: bold;
+      border-radius: 50px;
+      display: inline-block;
+      text-decoration: none;
+      color: black;
+    }
+
+    .btn-design:hover{
+      color: black;
+      transform: scale(1.05);
+    }
+
+    footer{
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+      margin-top: 80px;
+    }
+
+  </style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark py-3">
+
+  <div class="container">
+
+    <a class="navbar-brand" href="index.html">BuildMax</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active text-warning" href="#">Modern Design</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+
+  <div class="container">
+
+    <h1>Modern Design</h1>
+    <p class="mt-3 fs-5">Creative architecture and stylish modern construction solutions.</p>
+
+  </div>
+
+</section>
+
+<!-- Cards -->
+<section class="py-5">
+
+  <div class="container py-5">
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="design-card">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1974&auto=format&fit=crop">
+          <div class="design-content">
+            <h3>Luxury Villa</h3>
+            <p class="text-muted">Modern villa design.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="design-card">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1974&auto=format&fit=crop">
+          <div class="design-content">
+            <h3>Commercial Building</h3>
+            <p class="text-muted">Smart architecture.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="design-card">
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1974&auto=format&fit=crop">
+          <div class="design-content">
+            <h3>Interior Design</h3>
+            <p class="text-muted">Modern interiors.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Info Section -->
+<section class="pb-5">
+
+  <div class="container">
+
+    <div class="info-box text-center">
+
+      <h2 class="fw-bold mb-3">Why Choose Our Modern Designs?</h2>
+
+      <p class="text-muted fs-5">
+        We create innovative, modern and stylish architectural solutions.
+      </p>
+
+      <!-- 🔥 PRE-ADDED LINK -->
+      <a href="exlpore more design.html" class="btn-design mt-4">
+        Explore More Designs
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 BuildMax Construction. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Smart Planning</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:#f1f5f9;
+  color:#0f172a;
+}
+
+body.modal-open{
+  overflow:hidden;
+}
+
+/* HERO */
+.hero{
+  height:70vh;
+  background:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+  color:white;
+}
+
+.hero::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.55);
+}
+
+.hero-content{
+  position:relative;
+  z-index:1;
+}
+
+.btn{
+  margin-top:20px;
+  padding:12px 22px;
+  background:#3b82f6;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+/* SECTION */
+.section{
+  padding:60px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.title{
+  text-align:center;
+  font-size:34px;
+  margin-bottom:10px;
+}
+
+.subtitle{
+  text-align:center;
+  color:#64748b;
+  margin-bottom:40px;
+}
+
+/* CARDS FIXED */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+  text-align:center;
+}
+
+/* STEPS FIXED */
+.steps{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  margin-top:20px;
+}
+
+.step{
+  background:white;
+  padding:15px;
+  border-left:5px solid #3b82f6;
+  border-radius:8px;
+}
+
+/* MODAL */
+.modal{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.6);
+  justify-content:center;
+  align-items:center;
+  z-index:9999;
+}
+
+.modal-box{
+  background:white;
+  width:90%;
+  max-width:500px;
+  padding:25px;
+  border-radius:12px;
+}
+
+input,select,textarea{
+  width:100%;
+  padding:10px;
+  margin-bottom:10px;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+
+textarea{height:100px;}
+
+.submit-btn{
+  width:100%;
+  padding:12px;
+  background:#3b82f6;
+  color:white;
+  border:none;
+  border-radius:8px;
+}
+
+/* SUCCESS */
+.success{
+  text-align:center;
+}
+
+.close-btn{
+  margin-top:10px;
+  width:100%;
+  padding:10px;
+  background:#111827;
+  color:white;
+  border:none;
+  border-radius:8px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-content">
+    <h1>Smart Planning</h1>
+    <p>Plan Your Construction with Modern Intelligence</p>
+    <button class="btn" onclick="openPlan()">Start Planning</button>
+  </div>
+</div>
+
+<!-- CARDS -->
+<div class="section">
+  <div class="title">Why Smart Planning?</div>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Cost Estimation</h3>
+      <p>Accurate budget planning for your project.</p>
+    </div>
+
+    <div class="card">
+      <h3>Time Management</h3>
+      <p>Finish projects on time with smart scheduling.</p>
+    </div>
+
+    <div class="card">
+      <h3>Resource Planning</h3>
+      <p>Optimize materials and labor efficiently.</p>
+    </div>
+
+  </div>
+</div>
+
+<!-- STEPS -->
+<div class="section">
+  <div class="title">Planning Steps</div>
+
+  <div class="steps">
+    <div class="step">Step 1: Share project details</div>
+    <div class="step">Step 2: Get smart planning report</div>
+    <div class="step">Step 3: Start construction</div>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="section" style="text-align:center;">
+  <button class="btn" onclick="openPlan()">Get Planning Report</button>
+</div>
+
+<!-- FORM MODAL -->
+<div id="planModal" class="modal">
+  <div class="modal-box">
+
+    <h2 style="color:#3b82f6;margin-bottom:10px;">Smart Planning Form</h2>
+
+    <form id="planForm">
+      <input type="text" placeholder="Project Name" required>
+      <input type="text" placeholder="Location" required>
+      <input type="number" placeholder="Budget" required>
+
+      <select>
+        <option>Project Type</option>
+        <option>House</option>
+        <option>Villa</option>
+        <option>Commercial</option>
+      </select>
+
+      <textarea placeholder="Details"></textarea>
+
+      <button class="submit-btn" type="submit">Generate Plan</button>
+    </form>
+
+    <button class="close-btn" onclick="closePlan()">Close</button>
+
+  </div>
+</div>
+
+<!-- SUCCESS POPUP -->
+<div id="successModal" class="modal">
+  <div class="modal-box success">
+    <h2 style="color:#3b82f6;">✔ Plan Generated</h2>
+    <p>Your smart planning report is ready.</p>
+    <button class="close-btn" onclick="closeSuccess()">OK</button>
+  </div>
+</div>
+
+<script>
+
+function openPlan(){
+  document.getElementById('planModal').style.display='flex';
+  document.body.classList.add('modal-open');
+}
+
+function closePlan(){
+  document.getElementById('planModal').style.display='none';
+  document.body.classList.remove('modal-open');
+}
+
+function openSuccess(){
+  document.getElementById('successModal').style.display='flex';
+  document.body.classList.add('modal-open');
+}
+
+function closeSuccess(){
+  document.getElementById('successModal').style.display='none';
+  document.body.classList.remove('modal-open');
+}
+
+document.getElementById('planForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  closePlan();
+  openSuccess();
+  this.reset();
+});
+
+</script>
+
+</body>
+</html>

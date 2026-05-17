@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Villa Design</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#0f0f0f;
+      color:#fff;
+    }
+
+    /* HERO */
+    .hero{
+      height:80vh;
+      background:url('https://images.unsplash.com/photo-1613977257363-707ba9348227') center/cover no-repeat;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      position:relative;
+    }
+
+    .hero::after{
+      content:'';
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.6);
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:1;
+    }
+
+    .hero h1{
+      font-size:52px;
+      letter-spacing:2px;
+    }
+
+    .hero p{
+      margin-top:10px;
+      font-size:18px;
+      color:#ddd;
+    }
+
+    .btn{
+      margin-top:20px;
+      padding:12px 22px;
+      background:gold;
+      color:#000;
+      border:none;
+      border-radius:6px;
+      cursor:pointer;
+      font-weight:bold;
+    }
+
+    /* SECTION */
+    .section{
+      padding:60px 20px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .title{
+      text-align:center;
+      font-size:34px;
+      margin-bottom:10px;
+      color:gold;
+    }
+
+    .subtitle{
+      text-align:center;
+      color:#aaa;
+      margin-bottom:40px;
+    }
+
+    /* FEATURES */
+    .features{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:#1a1a1a;
+      padding:20px;
+      border-radius:12px;
+      border:1px solid #333;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+      border-color:gold;
+    }
+
+    .card h3{
+      color:gold;
+      margin-bottom:10px;
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+      gap:15px;
+      margin-top:40px;
+    }
+
+    .gallery img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      border-radius:10px;
+      transition:0.3s;
+    }
+
+    .gallery img:hover{
+      transform:scale(1.05);
+    }
+
+    /* CTA */
+    .cta{
+      text-align:center;
+      margin-top:60px;
+    }
+
+    .cta button{
+      padding:14px 28px;
+      background:gold;
+      border:none;
+      color:#000;
+      font-weight:bold;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+    }
+
+    /* FOOTER */
+    footer{
+      text-align:center;
+      padding:30px;
+      color:#777;
+      border-top:1px solid #222;
+      margin-top:50px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Luxury Villa Design</h1>
+      <p>Experience Elite Living with Modern Architecture</p>
+      <button class="btn" onclick="openQuote()">Get Quote</button>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="section">
+    <div class="title">Why Choose Our Villas</div>
+    <div class="subtitle">Luxury meets comfort and modern design</div>
+
+    <div class="features">
+      <div class="card">
+        <h3>Premium Design</h3>
+        <p>High-end architectural structures with modern aesthetics.</p>
+      </div>
+      <div class="card">
+        <h3>Smart Living</h3>
+        <p>Automated systems for lighting, security and climate control.</p>
+      </div>
+      <div class="card">
+        <h3>Prime Location</h3>
+        <p>Villas designed for the best views and peaceful environment.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- GALLERY -->
+  <div class="section">
+    <div class="title">Villa Gallery</div>
+    <div class="subtitle">Interior & Exterior Showcase</div>
+
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+      <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227">
+      <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9">
+      
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="section cta">
+    <h2 style="color:gold;">Build Your Dream Luxury Villa</h2>
+    <p style="color:#aaa; margin:10px 0;">Contact us today for premium villa construction</p>
+    <button onclick="openQuote()">Get Free Consultation</button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Luxury Villa Designs | All Rights Reserved
+  </footer>
+
+  <script>
+    function openQuote(){
+      alert("Quote form will open here (you can connect modal)");
+    }
+  </script>
+
+</body>
+</html>

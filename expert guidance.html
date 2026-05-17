@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expert Guidance</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f8fafc;
+      color:#1f2937;
+    }
+
+    /* HERO */
+    .hero{
+      height:65vh;
+      background:url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d') center/cover no-repeat;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      position:relative;
+      color:white;
+    }
+
+    .hero::after{
+      content:'';
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.55);
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:1;
+    }
+
+    .hero h1{
+      font-size:48px;
+      margin-bottom:10px;
+    }
+
+    .hero p{
+      font-size:18px;
+      opacity:0.9;
+    }
+
+    .btn{
+      margin-top:20px;
+      padding:12px 22px;
+      background:#10b981;
+      color:white;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-weight:bold;
+    }
+
+    /* SECTION */
+    .section{
+      padding:60px 20px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .title{
+      text-align:center;
+      font-size:34px;
+      margin-bottom:10px;
+    }
+
+    .subtitle{
+      text-align:center;
+      color:#6b7280;
+      margin-bottom:40px;
+    }
+
+    /* EXPERT CARDS */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:white;
+      border-radius:12px;
+      padding:20px;
+      text-align:center;
+      box-shadow:0 4px 15px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-6px);
+    }
+
+    .card img{
+      width:100px;
+      height:100px;
+      border-radius:50%;
+      object-fit:cover;
+      margin-bottom:15px;
+      border:3px solid #10b981;
+    }
+
+    .card h3{
+      margin-bottom:5px;
+      color:#111827;
+    }
+
+    .card p{
+      color:#6b7280;
+      font-size:14px;
+    }
+
+    .badge{
+      display:inline-block;
+      margin-top:10px;
+      padding:5px 10px;
+      background:#dcfce7;
+      color:#166534;
+      font-size:12px;
+      border-radius:20px;
+    }
+
+    /* CTA */
+    .cta{
+      text-align:center;
+      margin-top:60px;
+    }
+
+    .cta button{
+      padding:14px 28px;
+      background:#10b981;
+      color:white;
+      border:none;
+      border-radius:8px;
+      font-weight:bold;
+      cursor:pointer;
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      color:#6b7280;
+      margin-top:50px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Expert Guidance</h1>
+      <p>Professional Advice for Construction & Design Projects</p>
+      <button class="btn" onclick="openHelp()">Get Expert Help</button>
+    </div>
+  </div>
+
+  <!-- EXPERTS -->
+  <div class="section">
+    <div class="title">Meet Our Experts</div>
+    <div class="subtitle">Experienced architects and engineers ready to guide you</div>
+
+    <div class="grid">
+
+      <div class="card">
+        <img src="w1.jpg" />
+        <h3>Maria Khan</h3>
+        <p>Senior Architect with 10+ years experience in modern housing projects.</p>
+        <div class="badge">Architecture Expert</div>
+      </div>
+
+      <div class="card">
+        <img src="w2.jpg" />
+        <h3>Sarah Ali</h3>
+        <p>Interior designer specializing in luxury and minimal design concepts.</p>
+        <div class="badge">Interior Expert</div>
+      </div>
+
+      <div class="card">
+        <img src="w3.jpg" />
+        <h3>Fatima Sehar
+        </h3>
+        <p>Civil engineer focused on safe, strong and modern infrastructure planning.</p>
+        <div class="badge">Engineering Expert</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="section cta">
+    <h2>Need Professional Guidance?</h2>
+    <p>Talk to our experts and start your project the right way</p>
+    <button onclick="openHelp()">Book Consultation</button>
+  </div>
+
+  <footer>
+    © 2026 Expert Construction Guidance | All Rights Reserved
+  </footer>
+
+  <script>
+    function openHelp(){
+      alert("Expert consultation form will open here");
+    }
+  </script>
+
+  <!-- BOOK CONSULTATION MODAL -->
+  <div id="consultModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.6); align-items:center; justify-content:center;">
+    <div style="background:#fff; width:90%; max-width:500px; padding:25px; border-radius:12px; position:relative;">
+      <h2 style="margin-bottom:15px; color:#10b981;">Book Your Consultation</h2>
+      <form>
+        <input type="text" placeholder="Full Name" style="width:100%; padding:10px; margin-bottom:10px;" required />
+        <input type="email" placeholder="Email Address" style="width:100%; padding:10px; margin-bottom:10px;" required />
+        <input type="text" placeholder="Phone Number" style="width:100%; padding:10px; margin-bottom:10px;" required />
+        <select style="width:100%; padding:10px; margin-bottom:10px;">
+          <option>Choose Service</option>
+          <option>Architecture</option>
+          <option>Interior Design</option>
+          <option>Construction Guidance</option>
+        </select>
+        <textarea placeholder="Your Project Details" style="width:100%; padding:10px; height:100px; margin-bottom:10px;"></textarea>
+        <button type="submit" style="width:100%; padding:12px; background:#10b981; color:#fff; border:none; border-radius:8px; cursor:pointer;">Submit Request</button>
+      </form>
+      <button onclick="closeHelp()" style="margin-top:10px; width:100%; padding:10px; background:#111827; color:#fff; border:none; border-radius:8px;">Close</button>
+    </div>
+  </div>
+
+  <script>
+    function openHelp(){
+      document.getElementById('consultModal').style.display = 'flex';
+    }
+
+    function closeHelp(){
+      document.getElementById('consultModal').style.display = 'none';
+    }
+  </script>
+
+  <!-- SUCCESS POPUP -->
+  <div id="successModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.6); align-items:center; justify-content:center;">
+    <div style="background:#fff; padding:25px; border-radius:12px; text-align:center; width:300px;">
+      <h2 style="color:#10b981;">✔ Success</h2>
+      <p>Your consultation request has been submitted.</p>
+      <button onclick="closeSuccess()" style="margin-top:15px; padding:10px 20px; background:#10b981; color:#fff; border:none; border-radius:8px; cursor:pointer;">OK</button>
+    </div>
+  </div>
+
+  <script>
+    function openHelp(){
+      document.getElementById('consultModal').style.display = 'flex';
+    }
+
+    function closeHelp(){
+      document.getElementById('consultModal').style.display = 'none';
+    }
+
+    function showSuccess(){
+      document.getElementById('consultModal').style.display = 'none';
+      document.getElementById('successModal').style.display = 'flex';
+    }
+
+    function closeSuccess(){
+      document.getElementById('successModal').style.display = 'none';
+    }
+
+    document.addEventListener("DOMContentLoaded", function(){
+      const form = document.querySelector("#consultModal form");
+      form.addEventListener("submit", function(e){
+        e.preventDefault();
+        showSuccess();
+        form.reset();
+      });
+    });
+  </script>
+
+</body>
+</html>
